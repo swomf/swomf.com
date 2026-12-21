@@ -1,0 +1,133 @@
+/* this font took forever to pick */
+@font-face {
+  font-family: Libron;
+  src: url("/fonts/Libron-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Libron;
+  src: url("/fonts/Libron-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --bg: #0b0706;
+  --bg-panel: #14100c;
+  --text: #eadfcb;
+  --text-muted: #c3a982;
+  --border: #786347;
+  --accent: #e4c89d;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    16px / 1.65 Libron,
+    Georgia,
+    serif;
+}
+.wrap {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  max-width: 800px;
+  padding: 18px 24px 24px;
+  margin: auto;
+}
+main + .band {
+  margin-top: auto;
+}
+.band {
+  height: 16px;
+  border-block: 1px solid var(--border);
+  /* the lozenge type thing isnt actually art deco,
+   * its based on something i saw on a drum.
+   * most of the site is the same way
+   * u could call it "drum"-themed
+   */
+  background: url("../assets/lozenge-frame.svg") center / 40px 14px repeat-x;
+}
+header {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #483a2b;
+}
+main {
+  padding: 36px 0;
+}
+footer small {
+  font:
+    10px / 1.5 "Courier New",
+    monospace;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+}
+.intro h1,
+.intro p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  color: #cdbfa9;
+}
+.intro p {
+  margin-top: 0.6em;
+}
+a {
+  color: inherit;
+}
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.articles-link {
+  border: 1px solid var(--border);
+  background-color: var(--bg-panel);
+  text-decoration: none;
+  display: grid;
+  place-items: center;
+  width: min(100%, 300px);
+  aspect-ratio: 1 / 1;
+  margin-top: 34px;
+  text-align: center;
+  font-size: 24px;
+  line-height: 1.4;
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent 0 28px,
+    var(--border) 28px 30px
+  );
+}
+.articles-link:hover {
+  border-color: var(--accent);
+  background-color: #1b150f;
+}
+.articles-link span {
+  background: var(--bg-panel);
+  padding: 5px 12px;
+}
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-top: 18px;
+}
+@media (max-width: 680px) {
+  main {
+    padding: 30px 0;
+  }
+  header {
+    height: 72px;
+  }
+  .articles-link {
+    margin-top: 24px;
+  }
+}

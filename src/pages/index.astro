@@ -1,16 +1,40 @@
 ---
+import SwomfTitle from "../components/SwomfTitle.astro";
+import "../styles/style.css";
 ---
 
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="generator" content={Astro.generator} />
+    <meta name="darkreader-lock" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>swomf</title>
   </head>
   <body>
-    <h1>swomf</h1>
+    <div class="wrap">
+      <div class="band"></div>
+      <header>
+        <SwomfTitle />
+      </header>
+      <main>
+        <section class="intro">
+          <h1>hey im swomf</h1>
+          <p>website,</p>
+          <a class="articles-link" href="/blog/">
+            <span>
+              <!-- TODO: put krita art here -->
+              placeholder art
+              <br />
+              see articles
+            </span>
+          </a>
+        </section>
+      </main>
+      <div class="band"></div>
+      <footer>
+        <small>CC BY-SA</small>
+      </footer>
+    </div>
   </body>
 </html>

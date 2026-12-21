@@ -1,0 +1,32 @@
+---
+import eclipseUrl from "../assets/mandalas/eclipse.svg?url";
+import swirlyVineUrl from "../assets/swomf-title-swirly-vine.svg?url";
+---
+
+<a href="/" aria-label="swomf home">
+  <svg class="swomf-title" aria-hidden="true" viewBox="0 -77 334 100">
+    <image href={eclipseUrl} x="60" y="-130" width="206" height="206" />
+    <g fill="var(--text)">
+      <text>sw</text>
+      <text x="191.65">mf</text>
+    </g>
+    <image href={swirlyVineUrl} x="136" y="-55" width="54" height="56" />
+  </svg>
+</a>
+
+<style>
+  .swomf-title {
+    display: block;
+    font-size: 34px;
+    width: 3.34em;
+    height: 1em;
+    overflow: visible;
+  }
+  text {
+    font:
+      700 100px Libron,
+      Georgia,
+      serif;
+    letter-spacing: -2.5px;
+  }
+</style>

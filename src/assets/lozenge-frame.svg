@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="40"
+   height="14"
+   viewBox="0 0 40 14"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="lozenge-frame.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="12.907232"
+     inkscape:cx="13.55829"
+     inkscape:cy="8.6385679"
+     inkscape:current-layer="layer1"
+     inkscape:window-width="1536"
+     inkscape:window-height="865"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="thing"
+     id="layer1">
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:#b89d78"
+       d="M 0.04429679,0 20,6.9988926 39.955703,13.997785"
+       id="path1"
+       inkscape:label="diaglowering" />
+    <path
+       style="fill:none;stroke:#b89d78"
+       d="M 0.04429679,13.997785 20,6.9988926 39.955703,0"
+       id="path2"
+       inkscape:label="diagraising" />
+    <path
+       style="fill:#b89d78;stroke:none"
+       d="M 0.04429679,4.0088594 7.0210408,6.9988926 0.04429679,9.9889258 Z"
+       id="path3"
+       inkscape:label="diamondl" />
+    <path
+       style="fill:#b89d78;stroke:none"
+       d="m 39.955703,4.0088594 -6.976744,2.9900332 6.976744,2.9900332 z"
+       id="path4"
+       inkscape:label="diamondr" />
+  </g>
+</svg>

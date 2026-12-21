@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="100"
+   height="100"
+   viewBox="0 0 100 100"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="eclipse.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#0b0706"
+     inkscape:pageopacity="1"
+     inkscape:deskcolor="#14100c"
+     showguides="true"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:zoom="7.16"
+     inkscape:cx="50"
+     inkscape:cy="50.069832"
+     inkscape:window-width="1536"
+     inkscape:window-height="865"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g6">
+    <sodipodi:guide
+       position="50,50"
+       orientation="1,0"
+       id="guide1"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="50,50"
+       orientation="0,-1"
+       id="guide2"
+       inkscape:locked="false" />
+    <inkscape:page
+       x="0"
+       y="0"
+       width="100"
+       height="100"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath8">
+      <path
+         d="M 0,0 H 100 V 32.5 H 0 Z M 0,67.5 H 100 V 100 H 0 Z"
+         id="path8" />
+    </clipPath>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="mandala"
+     id="layer1">
+    <g
+       inkscape:label="mandala"
+       clip-path="url(#clipPath8)"
+       id="g6">
+      <g
+         id="g17"
+         inkscape:label="among us">
+        <path
+           style="fill:#b89d78;stroke:none"
+           d="M 47.346369,12.709497 50,5.027933 l 2.653631,7.681564 z"
+           id="path7" />
+        <path
+           style="fill:#b89d78;stroke:none"
+           d="m 55.726257,12.988827 2.513966,-4.6089387 0.698324,5.3072627 z"
+           id="path9" />
+        <path
+           style="fill:#b89d78;stroke:none"
+           d="m 46.22905,18.01676 c 0,0 1.675978,1.117318 2.653632,3.49162 C 49.860335,23.882682 50,27.094972 50,27.094972 c 0,0 -1.815642,-1.675978 -2.653631,-3.77095 C 46.50838,21.22905 46.22905,18.01676 46.22905,18.01676 Z"
+           id="path10" />
+        <path
+           style="fill:#b89d78;stroke:none"
+           d="m 53.77095,18.01676 c 0,0 -0.139665,3.21229 -1.117319,5.307262 C 51.675978,25.418994 50,27.094972 50,27.094972 c 0,0 0,-3.49162 0.977654,-5.586592 0.977653,-2.094972 2.793296,-3.49162 2.793296,-3.49162 z"
+           id="path11" />
+        <circle
+           style="fill:#b89d78;stroke:none"
+           id="path12"
+           cx="50"
+           cy="29.189943"
+           r="1.1173184" />
+        <path
+           style="fill:#b89d78;stroke:none"
+           d="M 52.653631,87.290503 50,94.972067 47.346369,87.290503 Z"
+           id="path13" />
+        <path
+           style="fill:#b89d78;stroke:none"
+           d="m 44.273743,87.011173 -2.513966,4.608939 -0.698324,-5.307263 z"
+           id="path14" />
+        <path
+           style="fill:#b89d78;stroke:none"
+           d="m 53.77095,81.98324 c 0,0 -1.675978,-1.117318 -2.653632,-3.49162 C 50.139665,76.117318 50,72.905028 50,72.905028 c 0,0 1.815642,1.675978 2.653631,3.77095 0.837989,2.094972 1.117319,5.307262 1.117319,5.307262 z"
+           id="path15" />
+        <path
+           style="fill:#b89d78;stroke:none"
+           d="m 46.22905,81.98324 c 0,0 0.139665,-3.21229 1.117319,-5.307262 C 48.324022,74.581006 50,72.905028 50,72.905028 c 0,0 0,3.49162 -0.977654,5.586592 -0.977653,2.094972 -2.793296,3.49162 -2.793296,3.49162 z"
+           id="path16" />
+        <circle
+           style="fill:#b89d78;stroke:none"
+           id="path17"
+           cx="50"
+           cy="70.810059"
+           r="1.1173184" />
+      </g>
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g17"
+         id="use17"
+         transform="rotate(22.5,50,50)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g17"
+         id="use18"
+         transform="rotate(45,50,50)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g17"
+         id="use19"
+         transform="rotate(67.5,50,50)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g17"
+         id="use20"
+         transform="rotate(90,50,50)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g17"
+         id="use21"
+         transform="rotate(112.5,50,50)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g17"
+         id="use22"
+         transform="rotate(135,50,50)" />
+      <use
+         x="0"
+         y="0"
+         xlink:href="#g17"
+         id="use23"
+         transform="rotate(157.5,50,50)" />
+      <circle
+         style="fill:none;stroke:#b89d78;stroke-width:1.8"
+         id="path82"
+         cx="50.139664"
+         cy="50"
+         r="37.569832"
+         inkscape:label="outerring" />
+      <circle
+         style="fill:none;stroke:#b89d78;stroke-width:0.65"
+         id="path83"
+         cx="50.139664"
+         cy="50"
+         r="35.19553"
+         inkscape:label="middlering" />
+      <circle
+         style="fill:none;stroke:#b89d78;stroke-width:1.2"
+         id="path84"
+         cx="50.139664"
+         cy="50"
+         r="32.960896"
+         inkscape:label="innerring" />
+    </g>
+  </g>
+</svg>
