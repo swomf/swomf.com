@@ -1,18 +1,4 @@
-/* this font took forever to pick */
-@font-face {
-  font-family: Libron;
-  src: url("/fonts/Libron-Regular.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: Libron;
-  src: url("/fonts/Libron-Bold.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
+@import "./fonts.css";
 :root {
   --bg: #0b0706;
   --bg-panel: #14100c;
