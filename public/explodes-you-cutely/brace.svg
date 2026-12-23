@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 460 44"
+   preserveAspectRatio="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="brace.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.926087"
+     inkscape:cx="230"
+     inkscape:cy="21.904762"
+     inkscape:window-width="1536"
+     inkscape:window-height="864"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="brace" />
+  <g
+     id="brace"
+     inkscape:groupmode="layer"
+     inkscape:label="brace"
+     fill="#b89d78">
+    <path
+       style="fill:#b89d78"
+       d="m 1.7829457,41.007752 c 0,0 6.1129568,-7.895903 10.6976743,-11.716501 4.584718,-3.820598 12.225914,-7.131783 24.451827,-7.131783 12.225914,0 103.665563,3.056479 132.192693,3.056479 28.52713,0 37.69657,-2.801772 43.0454,-5.094131 5.34884,-2.292359 11.97121,-7.895902 11.97121,-7.895902 0,0 -6.62237,8.150609 -14.51827,11.971207 -7.89591,3.820598 -15.5371,5.85825 -40.49834,5.85825 -24.96124,0 -116.910301,-4.075305 -132.192693,-4.075305 -15.282392,0 -21.650055,3.311185 -26.234773,6.367664 -4.5847172,3.056478 -8.9147283,8.660022 -8.9147283,8.660022 z"
+       id="path1"
+       inkscape:label="left" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#path1"
+       id="use1"
+       transform="matrix(-1,0,0,1,459.99975,0)"
+       inkscape:label="right" />
+    <path
+       id="path2"
+       style="fill:#b89d78"
+       d="M 230.25391 6.1132812 L 224.14258 12.226562 L 230.25391 18.339844 L 236.36719 12.226562 L 230.25391 6.1132812 z M 230.25391 9.6796875 L 232.80273 12.226562 L 230.25391 14.773438 L 227.70703 12.226562 L 230.25391 9.6796875 z "
+       inkscape:label="centerdiamond" />
+  </g>
+</svg>

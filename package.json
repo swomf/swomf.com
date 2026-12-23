@@ -14,7 +14,8 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "astro": "^7.5.2"
+    "astro": "^7.5.2",
+    "matter-js": "^0.20.0"
   },
   "devDependencies": {
     "prettier": "3",

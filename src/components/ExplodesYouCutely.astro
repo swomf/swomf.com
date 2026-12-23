@@ -1,0 +1,170 @@
+---
+const DEBUG_SHOW_HITBOXES = false; // we are eyeballing the PNG
+
+// hitbox is
+// [x1, y1, x2, y2, radius]
+// where its a rounded rectangle.
+
+// NOTE: the "left/right" is based on where YOU are,
+// not where the stickman is facing
+// (which is technically left-forward-ish)
+const pieces = [
+  {
+    name: "head",
+    x: 97,
+    y: 86,
+    width: 208,
+    height: 176,
+    hitbox: [185, 174, 215, 174, 78],
+  },
+  {
+    name: "torso",
+    x: 156,
+    y: 247,
+    width: 112,
+    height: 277,
+    hitbox: [241, 267, 204, 493, 19],
+  },
+  {
+    name: "left-arm",
+    x: 156,
+    y: 283,
+    width: 85,
+    height: 206,
+    hitbox: [219, 306, 178, 465, 20],
+  },
+  {
+    name: "right-arm",
+    x: 214,
+    y: 287,
+    width: 91,
+    height: 237,
+    hitbox: [240, 312, 278, 490, 22],
+  },
+  {
+    name: "left-leg",
+    x: 108,
+    y: 489,
+    width: 116,
+    height: 296,
+    hitbox: [200, 513, 136, 756, 21],
+  },
+  {
+    name: "right-leg",
+    x: 185,
+    y: 490,
+    width: 99,
+    height: 300,
+    hitbox: [208, 513, 220, 759, 21],
+  },
+];
+---
+
+<button type="button" class="explodes-you-cutely" disabled>
+  <svg class="blast-zone" viewBox="0 0 320 300" aria-hidden="true">
+    <defs>
+      <pattern
+        id="blast-zone-dots"
+        width="12"
+        height="12"
+        patternUnits="userSpaceOnUse"
+      >
+        <circle cx="1" cy="1" r=".75" fill="var(--border)" />
+      </pattern>
+    </defs>
+    <rect width="320" height="300" fill="url(#blast-zone-dots)" />
+    <g fill="none" stroke="var(--border)">
+      <circle cx="160" cy="147" r="111" />
+      <!-- sniper ticks -->
+      <path d="M37 147h17m212 0h17M160 25v18m0 207v18" />
+    </g>
+    <g class="doll" transform="translate(98.5 15) scale(.305)">
+      {pieces.map(({ name, hitbox, ...bounds }) => {
+        const [x1, y1, x2, y2, radius] = hitbox;
+        return (
+          <g data-name={name} data-hitbox={hitbox.join(" ")}>
+            <image
+              href={`/explodes-you-cutely/sprite/${name}.png`}
+              {...bounds}
+            />
+            {DEBUG_SHOW_HITBOXES && (
+              <line
+                {...{ x1, y1, x2, y2 }}
+                stroke="red"
+                stroke-width={radius * 2}
+                stroke-linecap="round"
+                opacity=".4"
+              />
+            )}
+          </g>
+        );
+      })}
+    </g>
+  </svg>
+  <span class="caption">click to explode him</span>
+</button>
+
+<script>
+  import { makeCutelyExplodable } from "./explodes-you-cutely.js";
+  for (const guy of document.querySelectorAll<HTMLButtonElement>(
+    ".explodes-you-cutely",
+  )) {
+    makeCutelyExplodable(guy);
+    guy.disabled = false;
+  }
+</script>
+
+<style>
+  button {
+    width: 100%;
+    max-width: 468px;
+    justify-self: end;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  button::before,
+  button::after {
+    content: "";
+    display: block;
+    height: 42px;
+    background: url("/explodes-you-cutely/brace.svg") center / 100% 100%
+      no-repeat;
+  }
+  button::after {
+    transform: scaleY(-1);
+  }
+  button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+  }
+  button:hover .caption {
+    color: var(--accent);
+  }
+  .blast-zone {
+    width: 100%;
+    height: 220px;
+    display: block;
+    margin: 12px auto;
+  }
+  .caption {
+    display: block;
+    margin: 0 8px;
+    padding: 13px 12px 5px;
+    border-top: 1px solid var(--border);
+    font-size: 18px;
+    line-height: normal;
+  }
+  @media (max-width: 680px) {
+    button {
+      max-width: none;
+    }
+    .blast-zone {
+      height: 230px;
+    }
+  }
+</style>
