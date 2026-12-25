@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="290"
+   height="218"
+   viewBox="0 0 290 218"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="404-ticket.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.2844037"
+     inkscape:cx="144.92737"
+     inkscape:cy="108.84776"
+     inkscape:window-width="1536"
+     inkscape:window-height="865"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     style="fill:#786347"
+     d="M 43.234637,7.3072626 287.72346,54.195531 258.79888,203.99441 l -17.05028,-2.13128 -10.96089,-4.87151 -17.05028,4.87151 -14.00559,-6.08939 -19.7905,2.13129 -17.05028,-9.13408 -15.8324,5.17598 -9.13408,-10.9609 -10.04749,3.0447 -18.87709,-7.0028 -13.092179,1.82682 -16.74581,-7.00279 -13.092179,3.9581 -14.918994,-7.0028 H 34.100559 l -21.00838,-10.96089 z"
+     id="path1"
+     inkscape:label="paperrear" />
+  <path
+     style="fill:#c6ac87"
+     d="M 20.094972,26.184358 H 269.75978 V 179.02793 l -17.05028,0.91341 -12.78771,-3.04469 -15.22347,7.9162 -14.91899,-3.04469 -17.05028,5.17597 -20.70391,-5.17597 -14.00559,8.22067 -10.96089,-10.04749 -9.13408,4.87151 -20.09497,-3.04469 -12.78771,5.17597 -17.05028,-3.04469 -13.092179,6.08939 -14.918994,-5.17598 -16.74581,3.9581 -23.139665,-7.00279 z"
+     id="path2"
+     inkscape:label="papertorn" />
+  <path
+     style="fill:none;stroke:#786347"
+     d="M 134.57542,175.3743 H 27.706704 V 33.49162 H 262.14804 V 175.3743 H 155.27933"
+     id="path3"
+     inkscape:label="outerbox" />
+  <path
+     style="fill:none;stroke:#786347"
+     d="M 134.57542,173.54749 H 29.53352 V 35.622905 H 260.32123 V 173.54749 h -105.0419"
+     id="path4"
+     inkscape:label="innerbox" />
+  <path
+     style="fill:#2e2118;stroke:none"
+     d="m 144.92737,171.4162 2.74023,3.04469 -2.74023,3.0447 -2.74022,-3.0447 z"
+     id="path5"
+     inkscape:label="diamond" />
+</svg>

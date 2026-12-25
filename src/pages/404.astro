@@ -1,0 +1,50 @@
+---
+import ticketUrl from "../assets/404-ticket.svg?url";
+import SiteLayout from "../layouts/SiteLayout.astro";
+---
+
+<SiteLayout title="404 | swomf">
+  <main>
+    <div class="ticket">
+      <img src={ticketUrl} alt="" width="290" height="218" />
+      <span>404</span>
+    </div>
+    <h1>empty</h1>
+    <a href="/">go home</a>
+  </main>
+</SiteLayout>
+
+<style>
+  main {
+    flex: 1;
+    grid-template-columns: auto;
+    gap: 16px;
+    place-content: center;
+    justify-items: center;
+  }
+  .ticket {
+    display: grid;
+    place-items: center;
+    transform: rotate(-5deg);
+    color: var(--bg);
+    font-size: 86px;
+    line-height: 1;
+    letter-spacing: -0.05em;
+  }
+  .ticket > * {
+    grid-area: 1 / 1;
+  }
+  h1 {
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 0;
+  }
+  main a {
+    /* i reverse it because it looks cooler */
+    color: var(--accent);
+  }
+  main a:hover {
+    color: var(--text);
+  }
+</style>
