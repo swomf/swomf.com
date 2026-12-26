@@ -1,0 +1,66 @@
+---
+import { parse } from "node-html-parser";
+import svgSrc from "../assets/angle-arithmetic-formulas.svg?raw";
+
+interface Props {
+  // names of svg layers to show
+  show: string[];
+}
+const parts = new Set(Astro.props.show);
+
+const svg = parse(svgSrc).querySelector("svg")!;
+for (const child of svg.children) {
+  const layer = child.getAttribute("inkscape:label");
+  if (!layer) continue;
+  if (!parts.delete(layer)) child.remove();
+}
+if (parts.size > 0)
+  throw new Error(`typo! no svg layer with the name: ${[...parts].join(", ")}`);
+---
+
+{/* this just means we put an (unsanitized) svg in there. */}
+<Fragment set:html={svg.toString()} />
+
+{/* https://github.com/withastro/astro/issues/4380
+ * is:global makes Astro not touch the <style> block.
+ * can't say i'm a fan of this workaround, but everything
+ * we are styling below is inside of that svg. */}
+<style is:global>
+  .angle-diagram {
+    display: block;
+    width: 100%;
+    max-height: 380px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+  }
+
+  /* stuff for, on the same slide, when an AngleChoice of whatever value is picked */
+  .angle-diagram .choice-overlay {
+    display: none;
+  }
+  [data-slide]:has(input[value="parallel"]:checked) .angle-diagram .parallel,
+  [data-slide]:has(input[value="corner"]:checked) .angle-diagram .corner,
+  [data-slide]:has(input[value="triangle"]:checked) .angle-diagram .triangle,
+  [data-slide]:has(input[value="cosine"]:checked) .angle-diagram .cosine,
+  [data-slide]:has(input[value="sine"]:checked) .angle-diagram .sine {
+    display: inline;
+  }
+
+  .angle-diagram .highlight-desired-sides,
+  .angle-diagram .highlight-desired-subsides {
+    animation: angle-diagram-pulse 3s step-end infinite;
+  }
+  .angle-diagram .highlight-desired-subsides {
+    animation-delay: -1.5s;
+  }
+
+  @keyframes angle-diagram-pulse {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0;
+    }
+  }
+</style>

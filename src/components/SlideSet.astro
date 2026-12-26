@@ -1,0 +1,111 @@
+---
+import arrowUrl from "../assets/leafy-arrow.svg?url";
+---
+
+<div data-slide-set>
+  <div class="slides">
+    <slot />
+  </div>
+  <nav hidden>
+    <button type="button" data-prev>
+      <img src={arrowUrl} alt="" /> Back
+    </button>
+    {/* <span> is for js, see script */}
+    <span></span>
+    <button type="button" data-next>
+      Next <img src={arrowUrl} alt="" />
+    </button>
+  </nav>
+</div>
+
+<script>
+  for (const set of document.querySelectorAll("[data-slide-set]")) {
+    const deck = set.querySelector(".slides")!;
+    const slides = Array.from(
+      deck.querySelectorAll<HTMLElement>(":scope > [data-slide]"),
+    );
+    const nav = set.querySelector("nav")!;
+    const prev = nav.querySelector<HTMLButtonElement>("[data-prev]")!;
+    const next = nav.querySelector<HTMLButtonElement>("[data-next]")!;
+    const position = nav.querySelector("span")!;
+    let index = 0;
+    function show(i: number) {
+      // when buttons get aria-disabled instead of stock disabled,
+      // they will keep focus and clicks but will give off a "disabled" vibe (w/ css)
+      // technically this isnt really needed, but i think it looks nicer when we tab around
+      if (i < 0 || i >= slides.length) return;
+      index = i;
+      slides.forEach((slide, n) => slide.classList.toggle("inactive", n !== i));
+      prev.ariaDisabled = String(i === 0);
+      next.ariaDisabled = String(i === slides.length - 1);
+      position.textContent = `Slide ${i + 1} of ${slides.length}`;
+    }
+    prev.onclick = () => show(index - 1);
+    next.onclick = () => show(index + 1);
+    deck.classList.add("slideshow");
+    show(0);
+    nav.hidden = false;
+  }
+</script>
+
+<style>
+  /* current slide is visible, the rest use visibility hidden.
+  * also they all get put in one grid cell.
+  * this is because, otherwise, there woudl be height jumps when
+  * we switch slides; that pisses me off */
+  .slideshow {
+    display: grid;
+  }
+  .slideshow > :global([data-slide]) {
+    grid-area: 1 / 1;
+    align-self: start;
+  }
+  .slideshow > :global(.inactive) {
+    visibility: hidden;
+  }
+  nav:not([hidden]) {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    margin-top: 16px;
+    background: var(--bg-panel);
+  }
+  nav > span {
+    align-self: center;
+  }
+  button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    min-height: 60px;
+    padding: 0 1.1em;
+    font: inherit;
+    color: var(--accent);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+  button:hover:not([aria-disabled="true"]) {
+    background: #2b221a;
+  }
+  button[aria-disabled="true"] {
+    opacity: 0.35;
+    cursor: default;
+  }
+  button > img {
+    width: 3em;
+    height: auto;
+  }
+  [data-prev] > img {
+    transform: scaleX(-1);
+  }
+  @media (max-width: 680px) {
+    button {
+      padding: 0 0.5em;
+      gap: 0.3em;
+    }
+    button > img {
+      width: 2em;
+    }
+  }
+</style>

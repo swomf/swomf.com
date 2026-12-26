@@ -3,4 +3,296 @@ layout: ../../layouts/PostLayout.astro
 title: how to forget all of trig
 ---
 
-todo $a+b=c$.
+import SlideSet from "../../components/SlideSet.astro";
+import SlideEntry from "../../components/SlideEntry.astro";
+import AngleChoice from "../../components/AngleChoice.astro";
+import AngleDiagram from "../../components/AngleDiagram.astro";
+
+TODO desc, high school intended audience, etc
+
+---
+
+## pythagorean things
+
+TODO, identity and arcfunctions
+
+## law of (co)sines
+
+TODO, i dont know if i want to include heron's formula
+
+## angle arithmetic formulas
+
+There are a lot of angle arithmetic formulas. Instead of remembering any,
+especially since I forget them/switch signs wrongly/whatever, I just remember
+a figure that explains
+$\sin(\alpha+\beta)$ and $\cos(\alpha+\beta)$
+intuitively. It also helps me re-derive most of the other formulas.
+
+Now, if I were to _instead_ try to remember
+$\cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\alpha\sin\beta$
+by saying "only $\cos$ has the opposite sign in the middle",
+I'll forget which equations use "opposite in the middle", and
+then get mixed up.
+Thus the figure below helps me safely forget trig.
+
+If it feels uncomfortable or "too simple to wrap your head around"
+(which is a thing that exists), try doing it from scratch, sleeping on it,
+then doing it from scratch again. It might help, or not.
+
+<SlideSet>
+<SlideEntry>
+<AngleDiagram
+  slot="slide-figure"
+  show={[
+    "beta-triangle",
+    "alpha-triangle",
+    "unit-hypotenuse",
+  ]}
+/>
+
+### basically i just do this figure
+
+This figure shows, "right-triangle"-ly,
+what it means to add the angles $\alpha + \beta$.
+
+We have a $\beta$-right triangle, an $\alpha$-right triangle,
+and when we stack them and draw a dotted line we build an
+$(\alpha + \beta)$-right triangle.
+
+By keeping track of hypotenuses, opposites, and adjacents,
+we can figure out $\sin(\alpha + \beta)$ and $\cos(\alpha + \beta)$.
+
+I'll build it and walk you through.
+
+</SlideEntry>
+<SlideEntry>
+<AngleDiagram slot="slide-figure" show={["beta-triangle"]} />
+
+### start with a right triangle
+
+I label this one $\beta$.
+
+</SlideEntry>
+<SlideEntry>
+<AngleDiagram slot="slide-figure" show={["beta-triangle", "alpha-triangle"]} />
+
+### slap another one on
+
+I label this one $\alpha$.
+
+</SlideEntry>
+<SlideEntry>
+<AngleDiagram
+  slot="slide-figure"
+  show={[
+    "beta-triangle",
+    "alpha-triangle",
+    "unit-hypotenuse",
+    "desired-sides",
+  ]}
+/>
+
+### make the hypotenuse 1
+
+This is nice because the legs of the dotted triangle,
+i.e. the $(\alpha+\beta)$ triangle, become
+the two lengths we want.
+
+<div class="formula">
+
+$\text{base} = \cos(\alpha + \beta)$
+
+$\text{height} = \sin(\alpha + \beta)$
+
+</div>
+
+This is actually enough. To acquire $\sin(\alpha+\beta)$ and
+$\cos(\alpha+\beta)$, all you do is solve this figure.
+
+It's a creative figure to solve, so I will walk
+you through that too.
+
+</SlideEntry>
+<SlideEntry>
+<AngleDiagram
+  slot="slide-figure"
+  show={[
+    "beta-triangle",
+    "alpha-triangle",
+    "unit-hypotenuse",
+    "alpha-triangle-sides",
+  ]}
+/>
+
+### work back down
+
+Start with the $\alpha$ triangle. Its hypotenuse is 1.
+
+The side <span class="formula">adjacent</span> to $\alpha$
+has length $1 \cdot$ <span class="formula">$\cos\alpha$</span>.
+
+The side <span class="formula">opposite</span> to $\alpha$
+has length $1 \cdot$ <span class="formula">$\sin\alpha$</span>.
+
+</SlideEntry>
+<SlideEntry>
+<AngleDiagram
+  slot="slide-figure"
+  show={[
+    "beta-triangle",
+    "alpha-triangle",
+    "unit-hypotenuse",
+    "alpha-triangle-sides",
+    "beta-triangle-sides",
+  ]}
+/>
+
+### work back down, more
+
+Look at the $\beta$ triangle. Its hypotenuse is $\cos\alpha$.
+
+The side <span class="formula">adjacent</span> to $\beta$
+has length $\cos\alpha \cdot$ <span class="formula">$\cos\beta$</span>.
+
+The side <span class="formula">opposite</span> to $\beta$
+has length $\cos\alpha \cdot$ <span class="formula">$\sin\beta$</span>.
+
+<div class="formula">
+
+$\text{full base} = \cos\alpha\cos\beta$
+
+$\text{lower height} = \cos\alpha\sin\beta$
+
+</div>
+
+</SlideEntry>
+<SlideEntry>
+<AngleDiagram
+  slot="slide-figure"
+  show={[
+    "beta-triangle",
+    "alpha-triangle",
+    "unit-hypotenuse",
+    "alpha-triangle-sides",
+    "beta-triangle-sides",
+    "desired-sides",
+    "desired-subsides",
+  ]}
+/>
+
+### we're close
+
+If you look at the diagram, the base we found is too long, the height isn't
+tall enough.
+
+Wishfully, the base will look like
+
+<span class="formula">$\cos(\alpha + \beta) = \cos\alpha\cos\beta - \text{(a length?)}$</span>
+
+and the height will look like
+
+<span class="formula">$\sin(\alpha + \beta) = \cos\alpha\sin\beta + \text{(a height?)}$</span>
+
+The wishes of interest are highlighted in pink.
+
+</SlideEntry>
+<SlideEntry>
+<AngleDiagram
+  slot="slide-figure"
+  show={[
+    "beta-triangle",
+    "alpha-triangle",
+    "unit-hypotenuse",
+    "alpha-triangle-sides",
+    "beta-triangle-sides",
+    "upper-right-triangle",
+    "angle-chasing",
+  ]}
+/>
+
+### the upper-right triangle
+
+If we look at that new dotted line we noticed in the last step,
+we can make a small triangle.
+
+<fieldset class="angle-choices">
+  <legend>pick a step to see our angle-finding</legend>
+  <AngleChoice group="angle-chase" value="none">
+    <span>(No highlight)</span>
+  </AngleChoice>
+  <AngleChoice group="angle-chase" value="parallel">
+    <span>1) From $\beta$ to $\beta$ is "parallel lines and transversal".</span>
+  </AngleChoice>
+  <AngleChoice group="angle-chase" value="corner">
+    {/* prettier-ignore */}
+    <span>2) From $\beta$ to $90^\circ - \beta$ is because they're part of the same $90^\circ$ angle.</span>
+  </AngleChoice>
+  <AngleChoice group="angle-chase" value="triangle">
+    <span>3) From $90^\circ - \beta$ to $\beta$ is triangle rules.</span>
+  </AngleChoice>
+</fieldset>
+
+</SlideEntry>
+<SlideEntry>
+<AngleDiagram
+  slot="slide-figure"
+  show={[
+    "beta-triangle",
+    "alpha-triangle",
+    "unit-hypotenuse",
+    "alpha-triangle-sides",
+    "beta-triangle-sides",
+    "upper-right-triangle",
+    "upper-right-triangle-sides",
+  ]}
+/>
+
+### finish up work
+
+Zoom in on the $\beta$ triangle in the upper right.
+(It's cramped... IRL I make a larger figure.)
+
+Its hypotenuse is $\sin\alpha$.
+
+The side <span class="formula">adjacent</span> to $\beta$
+has length $\sin\alpha \cdot$ <span class="formula">$\cos\beta$</span>.
+
+The side <span class="formula">opposite</span> to $\beta$
+has length $\sin\alpha \cdot$ <span class="formula">$\sin\beta$</span>.
+
+</SlideEntry>
+<SlideEntry>
+<AngleDiagram
+  slot="slide-figure"
+  show={[
+    "beta-triangle",
+    "alpha-triangle",
+    "unit-hypotenuse",
+    "alpha-triangle-sides",
+    "beta-triangle-sides",
+    "upper-right-triangle",
+    "upper-right-triangle-sides",
+    "final-terms-segments",
+  ]}
+/>
+
+### add and subtract
+
+And we're done!
+
+<fieldset class="angle-choices">
+  <legend>pick to see adding/subtracting</legend>
+  <AngleChoice group="angle-formula" value="none">
+    <span>(No highlight)</span>
+  </AngleChoice>
+  <AngleChoice group="angle-formula" value="cosine">
+    <span class="formula">$\cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\alpha\sin\beta$</span>
+  </AngleChoice>
+  <AngleChoice group="angle-formula" value="sine">
+    <span class="formula">$\sin(\alpha + \beta) = \cos\alpha\sin\beta + \sin\alpha\cos\beta$</span>
+  </AngleChoice>
+</fieldset>
+</SlideEntry>
+</SlideSet>
+
+Now that you have these you can derive every other formula.

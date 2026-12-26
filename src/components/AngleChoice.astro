@@ -1,0 +1,31 @@
+---
+interface Props {
+  group: string;
+  value: string;
+}
+const { group, value } = Astro.props;
+---
+
+<label>
+  <input type="radio" name={group} value={value} checked={value === "none"} />
+  <slot />
+</label>
+
+<style>
+  :global(.angle-choices) {
+    margin: 1em 0;
+    padding: 0.4em 0.8em;
+    border: 1px solid var(--border);
+  }
+  :global(.angle-choices legend) {
+    color: var(--text-muted);
+  }
+  label {
+    display: block;
+    padding: 0.25em 0;
+    cursor: pointer;
+  }
+  input {
+    accent-color: var(--accent);
+  }
+</style>

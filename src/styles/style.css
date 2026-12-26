@@ -5,6 +5,7 @@
   --text: #eadfcb;
   --text-muted: #c3a982;
   --border: #786347;
+  --border-dim: #483a2b;
   --accent: #e4c89d;
 }
 * {
@@ -44,7 +45,7 @@ header {
   height: 88px;
   display: flex;
   align-items: center;
-  border-bottom: 1px solid #483a2b;
+  border-bottom: 1px solid var(--border-dim);
 }
 main {
   padding: 36px 0;

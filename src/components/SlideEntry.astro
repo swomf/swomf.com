@@ -1,0 +1,21 @@
+<section data-slide>
+  <slot name="slide-figure" />
+  <div>
+    <slot />
+  </div>
+</section>
+
+<style>
+  section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 32px;
+    padding: 16px 0;
+  }
+  @media (max-width: 680px) {
+    section {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="66"
+   height="32"
+   viewBox="0 0 66 32"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="leafy-arrow.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="15.445798"
+     inkscape:cx="31.141155"
+     inkscape:cy="17.577596"
+     inkscape:window-width="1536"
+     inkscape:window-height="865"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="vine"
+     id="g1">
+    <path
+       style="fill:none;stroke:#e4c89d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
+       d="m 3.0391061,23.29578 c 0,0 2.9944135,2.011173 6.9720669,2.011173 3.977654,0 9.608939,-4.424581 9.608939,-8.402234 0,-3.977654 -1.877095,-6.569833 -5.631285,-6.569833 -3.75419,0 -4.6480449,1.564246 -4.1564248,4.379888 0.4916198,2.815643 1.5642458,2.592179 3.5754188,2.011174 2.011173,-0.581006 1.608939,-2.413408 1.608939,-2.413408"
+       id="path1" />
+    <path
+       style="fill:none;stroke:#e4c89d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
+       d="m 15.597765,23.284916 c 0,0 9.251397,-7.106145 17.206704,-7.865922 7.955308,-0.759776 26.324023,0.491621 26.324023,0.491621"
+       id="path2" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="arrow"
+     id="g2">
+    <path
+       style="fill:none;stroke:#e4c89d;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+       d="M 44.960894,5.0055866 59.932961,16 44.960894,26.994413"
+       id="path3" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="leaves"
+     id="g4">
+    <path
+       style="fill:#e4c89d;stroke:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+       d="m 27.888268,16.804469 c 0,0 -4.871508,-4.469273 -4.379888,-7.2849159 C 24,6.7039106 26.413408,2.9050279 26.413408,2.9050279 c 0,0 3.173184,4.9162012 3.173184,7.5977651 0,2.681565 -1.698324,6.301676 -1.698324,6.301676 z"
+       id="path4" />
+    <path
+       style="fill:#e4c89d;stroke:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+       d="m 35.575419,15.50838 c 0,0 -0.446927,6.52514 -2.27933,8.759776 -1.832402,2.234637 -7.50838,4.424581 -7.50838,4.424581 0,0 1.474861,-7.284916 3.888269,-8.893854 2.413407,-1.608939 5.899441,-4.290503 5.899441,-4.290503 z"
+       id="path5" />
+  </g>
+</svg>
