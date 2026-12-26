@@ -47,11 +47,13 @@ header {
   border-bottom: 1px solid #483a2b;
 }
 main {
+  padding: 36px 0;
+}
+.home {
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 48px;
-  padding: 36px 0;
 }
 footer small {
   font:
@@ -112,9 +114,11 @@ footer {
 }
 @media (max-width: 680px) {
   main {
+    padding: 30px 0;
+  }
+  .home {
     grid-template-columns: 1fr;
     gap: 26px;
-    padding: 30px 0;
   }
   header {
     height: 72px;
