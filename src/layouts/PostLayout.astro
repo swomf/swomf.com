@@ -1,0 +1,15 @@
+---
+import SiteLayout from "./SiteLayout.astro";
+import "katex/dist/katex.min.css";
+
+const { title } = Astro.props.frontmatter;
+---
+
+<SiteLayout title={`${title} | swomf`}>
+  <main>
+    <article>
+      <h1>{title}</h1>
+      <slot />
+    </article>
+  </main>
+</SiteLayout>
