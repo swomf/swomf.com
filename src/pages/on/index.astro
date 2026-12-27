@@ -1,14 +1,43 @@
 ---
 import SiteLayout from "../../layouts/SiteLayout.astro";
+
+type Post = { url: string; frontmatter: { title: string; tags?: string[] } };
+const posts = Object.values(
+  import.meta.glob<Post>("./*.mdx", { eager: true }),
+).sort((a, b) => a.frontmatter.title.localeCompare(b.frontmatter.title));
 ---
 
 <SiteLayout title="writings | swomf">
   <main>
-    <section>
-      <h1>writings</h1>
-      <p>
-        <a href="/on/trig/">how to forget all of trig</a>
-      </p>
-    </section>
+    <h1>WAOW!</h1>
+    <p>my website has stuff in it...? crazy i know</p>
+    <h2>writings</h2>
+    <ul id="writings">
+      {posts.map(({ url, frontmatter: { title, tags = [] } }) => (
+        <li>
+          <a href={url}>{title}</a>
+          {tags.length > 0 && <small>{tags.join(", ")}</small>}
+        </li>
+      ))}
+    </ul>
+    <h2>projects</h2>
+    <p>todo</p>
   </main>
 </SiteLayout>
+
+<style>
+  #writings {
+    list-style: none;
+    padding: 0;
+  }
+  #writings li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 0.65em;
+  }
+  #writings small {
+    color: var(--text-muted);
+    font-size: 0.875em;
+  }
+</style>

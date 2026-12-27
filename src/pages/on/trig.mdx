@@ -1,14 +1,18 @@
 ---
 layout: ../../layouts/PostLayout.astro
 title: how to forget all of trig
+tags: [hs]
 ---
 
+import PostTags from "../../components/PostTags.astro";
 import SlideSet from "../../components/SlideSet.astro";
 import SlideEntry from "../../components/SlideEntry.astro";
 import AngleChoice from "../../components/AngleChoice.astro";
 import AngleDiagram from "../../components/AngleDiagram.astro";
 
 TODO desc, high school intended audience, etc
+
+<PostTags tags={frontmatter.tags} />
 
 ---
 

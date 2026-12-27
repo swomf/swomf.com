@@ -1,0 +1,39 @@
+---
+interface Props {
+  tags?: string[];
+}
+
+const { tags = [] } = Astro.props;
+---
+
+{tags.length > 0 && (
+  <ul class="post-tags">
+    {tags.map((tag) => (
+      <li>{tag}</li>
+    ))}
+  </ul>
+)}
+
+<style>
+  .post-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.4em;
+    margin: 17px 0 22px;
+    padding: 0;
+    list-style: none;
+    color: var(--text-muted);
+    font-size: 0.875em;
+    /*font-style: italic;*/
+  }
+  .post-tags > li::before {
+    /* \langle */
+    content: "⟨" / "";
+    user-select: none;
+  }
+  .post-tags > li::after {
+    /* \rangle */
+    content: "⟩" / "";
+    user-select: none;
+  }
+</style>
